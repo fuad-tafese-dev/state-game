@@ -1,10 +1,20 @@
-# Python-US-state-game
-This is a simple game to memorize the name of the 50 states of United States of America. It uses pandas and turtle to create a UI that takes the guess of the state name and plot a correct guess into an US map. It also list out the name of the states that the user misses.
+# U.S. State Game
 
-### Getting Started
-1. Download the entire project folder and create an environment inside the folder
-2. Next in the cmd prompt activate the created environment and use the commandline 'pip install -r requirements.txt' to install all the required module in the environment
-3. Once all the installation is done click on the app.py to run the game. Also you can run the file by using commandline 'python app.py' keepin the created virtual environment activated.
-4. It will open on a window showing the map of US and asking names of the state in a text input box. Just type the state name and click on 'OK'. If you guessed it correctly then it should show up on the map. In this point, you have put the state name without any spelling mistake, you may use spaces where required and you dont have to worry about the upper or lower case. 
-5. Once you've guessed all the state names you could guess, type 'exit' into the text input box. Then you should open the 'States_to_learn.csv' folder that singled out all the state names that you had missed out.
-6. Enjoy the game!
+This is a small Python game I built while learning Turtle and Pandas. It shows a blank map of the United States and asks me to name the states one by one. When I guess correctly, the state name is written on the map in the right place.
+
+The state names and their map coordinates come from `50_states.csv`. If I type "Exit", the game saves the states I missed into `states_to_learn.csv`, so I can study them later. I liked that part — it turned the game into a small learning tool.
+
+I have a similar version in another repo; this one splits the drawing into `screen.py` and `player_pen.py`, which helped me practice organizing code into modules.
+
+## How to run it
+
+You need Python:
+
+```
+pip install -r requirements.txt
+python app.py
+```
+
+Keep `50_states.csv` and `blank_states_img.gif` in the same folder as `app.py`.
+
+Fuad Tafese — github.com/fuad-tafese-dev
